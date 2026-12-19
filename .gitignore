@@ -1,0 +1,25 @@
+# Entorno virtual (Nunca se sube a Git)
+venv/
+env/
+.venv/
+
+# Archivos compilados de Python (Basura del sistema)
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Base de datos local (Tus datos de prueba)
+*.db
+*.sqlite
+*.sqlite3
+
+# Archivos de entorno y secretos (Por si acaso añades contraseñas en el futuro)
+.env
+
+# Carpetas de tu editor de código (VS Code, IntelliJ, etc.)
+.vscode/
+.idea/
+
+# Archivos de sistema operativo
+.DS_Store
+Thumbs.db
